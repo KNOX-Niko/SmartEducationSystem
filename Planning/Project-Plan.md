@@ -2,7 +2,7 @@
 
 ## 1. Project Background
 
-## 2. Prolem Statement
+## 2. Problem Statement
 
 ## 3. Project Objective
 
