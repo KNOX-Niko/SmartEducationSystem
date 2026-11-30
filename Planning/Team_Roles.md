@@ -118,7 +118,7 @@ All team members are expected to:
 | Tool | Purpose |
 |---|---|
 | GitHub | Version control and documentation storage |
-| Trello | Task assignment and progress tracking |
+| GitHub | Task assignment and progress tracking |
 | Figma / Canva | UI/UX design and prototyping |
 | WhatsApp | Team communication |
 
