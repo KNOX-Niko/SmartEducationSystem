@@ -1,0 +1,381 @@
+<div id="edubridge-preview" class="eb-wireframe">
+  <div class="eb-preview-bar">
+    <div><strong>Smart Education</strong><span class="eb-preview-note">Core screen draft · Sample data</span></div>
+    <div class="eb-fidelity" aria-label="Preview mode">
+      <button type="button" class="cursor-interaction" data-mode="wireframe" aria-pressed="true">Wireframe</button>
+      <button type="button" class="cursor-interaction" data-mode="prototype" aria-pressed="false">Prototype</button>
+    </div>
+  </div>
+  <div class="eb-flow" aria-label="Core screens">
+    <button type="button" class="cursor-interaction" data-screen="login"><span>01</span> Student login</button>
+    <button type="button" class="cursor-interaction" data-screen="teacher-login"><span>02</span> Teacher login</button>
+    <button type="button" class="cursor-interaction" data-screen="register"><span>03</span> Student registration</button>
+    <button type="button" class="cursor-interaction" data-screen="dashboard"><span>04</span> Student dashboard</button>
+    <button type="button" class="cursor-interaction" data-screen="browse"><span>05</span> Find a tutor &amp; book</button>
+    <button type="button" class="cursor-interaction" data-screen="sessions"><span>06</span> My sessions</button>
+    <button type="button" class="cursor-interaction" data-screen="tutor"><span>07</span> Tutor dashboard</button>
+  </div>
+  <div class="eb-product" aria-label="Smart Education interface preview">
+    <aside class="eb-sidebar">
+      <div class="eb-brand"><span class="eb-brand-mark"><i data-lucide="graduation-cap" aria-hidden="true"></i></span><strong>Smart Education</strong></div>
+      <div class="eb-workspace-label" id="eb-workspace-label">STUDENT WORKSPACE</div>
+      <nav id="eb-nav" aria-label="Main navigation"></nav>
+      <div class="eb-sidebar-footer"><span class="eb-sdg">4</span><div><strong>Quality education</strong><span>One connection at a time.</span></div></div>
+    </aside>
+    <div class="eb-body">
+      <header class="eb-topbar"><div class="eb-breadcrumb" id="eb-breadcrumb">Student workspace <span>/</span> Dashboard</div><div class="eb-account"><span class="eb-avatar eb-avatar-small" id="eb-account-avatar">AR</span><span id="eb-account-name">Aina Rahman</span></div></header>
+      <main class="eb-main" id="eb-content"></main>
+      <div class="eb-toast" id="eb-toast" role="status" hidden></div>
+      <footer class="eb-footer"><span>Free peer tutoring. Equal opportunities.</span><span>All times MYT (UTC+8)</span></footer>
+    </div>
+  </div>
+  <div class="eb-preview-caption" id="eb-caption">01 / 07 · Student login</div>
+</div>
+<style>
+  #edubridge-preview{--eb-ink:light-dark(#242424,#eeeeee);--eb-muted:light-dark(#6b6b6b,#b0b0b0);--eb-line:light-dark(#e4e4e4,#3c3c3c);--eb-bg:light-dark(#f6f6f6,#191919);--eb-paper:light-dark(#ffffff,#242424);--eb-soft:light-dark(#eeeeee,#333333);--eb-purple:light-dark(#606060,#c0c0c0);--eb-purple-soft:light-dark(#ededed,#353535);--eb-purple-on:light-dark(#fff,#242424);--eb-blue:light-dark(#386bd6,#9ebaff);--eb-green:light-dark(#217253,#a0e0bd);--eb-green-soft:light-dark(#e9f6ee,#253f36);--eb-amber:light-dark(#91600d,#efce88);--eb-amber-soft:light-dark(#fff5df,#433825);--eb-red:light-dark(#a73549,#ffa9b9);--eb-red-soft:light-dark(#fff0f2,#442d3a);font-family:"Segoe UI",Arial,sans-serif;color:var(--eb-ink);font-size:14px;line-height:1.5;background:transparent;width:100%;}
+  #edubridge-preview *{box-sizing:border-box;}
+  #edubridge-preview [hidden]{display:none!important;}
+  #edubridge-preview button,#edubridge-preview input,#edubridge-preview select,#edubridge-preview textarea{font:inherit;}
+  #edubridge-preview button{color:inherit;}
+  #edubridge-preview button:disabled{cursor:default;opacity:.55;}
+  #edubridge-preview h1,#edubridge-preview h2,#edubridge-preview h3,#edubridge-preview p{margin:0;}
+  #edubridge-preview .eb-preview-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:0 100px 12px 0;}
+  #edubridge-preview .eb-preview-bar>div:first-child{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;}
+  #edubridge-preview .eb-preview-note,#edubridge-preview .eb-preview-caption{font-size:12px;color:var(--eb-muted);}
+  #edubridge-preview .eb-fidelity{display:flex;border:1px solid var(--eb-line);border-radius:8px;padding:3px;gap:3px;background:var(--eb-paper);}
+  #edubridge-preview .eb-fidelity button{background:transparent;border:0;border-radius:5px;padding:6px 10px;font-size:12px;color:var(--eb-muted);}
+  #edubridge-preview .eb-fidelity button[aria-pressed=true]{background:var(--eb-purple);color:var(--eb-purple-on);}
+  #edubridge-preview .eb-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 12px;}
+  #edubridge-preview .eb-flow button{background:var(--eb-paper);border:1px solid var(--eb-line);border-radius:8px;padding:10px 9px;text-align:left;font-size:12px;display:flex;align-items:center;gap:8px;}
+  #edubridge-preview .eb-flow button span{color:var(--eb-muted);font-size:11px;letter-spacing:.07em;}
+  #edubridge-preview .eb-flow button[aria-current=page]{background:var(--eb-purple-soft);color:var(--eb-purple);border-color:var(--eb-purple);}
+  #edubridge-preview .eb-product{display:grid;grid-template-columns:177px minmax(0,1fr);background:var(--eb-bg);border:1px solid var(--eb-line);border-radius:14px;overflow:hidden;min-height:646px;}
+  #edubridge-preview .eb-sidebar{display:flex;flex-direction:column;background:var(--eb-paper);padding:24px 12px 18px;border-right:1px solid var(--eb-line);min-width:0;}
+  #edubridge-preview .eb-brand{display:flex;align-items:center;gap:9px;margin:0 4px 40px;}
+  #edubridge-preview .eb-brand-mark{width:32px;height:32px;background:var(--eb-purple);border-radius:9px;color:var(--eb-purple-on);display:grid;place-items:center;flex-shrink:0;}
+  #edubridge-preview .eb-brand-mark i,#edubridge-preview .eb-brand-mark svg{width:20px;height:20px;}
+  #edubridge-preview .eb-brand strong{font-size:17px;letter-spacing:-.5px;font-weight:650;}
+  #edubridge-preview .eb-brand strong span{display:block;font-size:11px;letter-spacing:1px;font-weight:600;margin-top:1px;color:var(--eb-muted);}
+  #edubridge-preview .eb-workspace-label{font-size:11px;font-weight:650;letter-spacing:1px;color:var(--eb-muted);margin:0 10px 12px;}
+  #edubridge-preview #eb-nav{display:grid;gap:6px;}
+  #edubridge-preview #eb-nav button{display:flex;align-items:center;gap:10px;background:transparent;border:0;border-radius:8px;text-align:left;padding:11px 10px;color:var(--eb-muted);font-size:12px;}
+  #edubridge-preview #eb-nav button[aria-current=page]{background:var(--eb-purple-soft);color:var(--eb-purple);font-weight:600;}
+  #edubridge-preview i,#edubridge-preview svg{width:17px;height:17px;flex-shrink:0;}
+  #edubridge-preview .eb-sidebar-footer{margin:auto 4px 0;padding-top:40px;display:flex;align-items:center;gap:8px;}
+  #edubridge-preview .eb-sdg{background:#c62030;color:#fff;display:grid;place-items:center;border-radius:5px;width:26px;height:31px;font-weight:700;font-size:18px;flex-shrink:0;}
+  #edubridge-preview .eb-sidebar-footer strong{display:block;font-size:11px;font-weight:600;}
+  #edubridge-preview .eb-sidebar-footer div>span{display:block;font-size:11px;color:var(--eb-muted);margin-top:2px;}
+  #edubridge-preview .eb-body{min-width:0;display:flex;flex-direction:column;}
+  #edubridge-preview .eb-topbar{background:var(--eb-paper);display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:68px;padding:16px 28px;border-bottom:1px solid var(--eb-line);font-size:11px;}
+  #edubridge-preview .eb-breadcrumb{color:var(--eb-muted);}
+  #edubridge-preview .eb-breadcrumb span{margin:0 10px;opacity:.5;}
+  #edubridge-preview .eb-account{display:flex;align-items:center;gap:8px;white-space:nowrap;font-size:11px;}
+  #edubridge-preview .eb-avatar{width:40px;height:40px;flex-shrink:0;display:grid;place-items:center;background:var(--eb-purple-soft);border:1px solid var(--eb-line);color:var(--eb-purple);border-radius:50%;font-size:12px;font-weight:600;}
+  #edubridge-preview .eb-avatar-small{width:28px;height:28px;font-size:11px;}
+  #edubridge-preview .eb-avatar-blue{background:var(--eb-soft);color:var(--eb-blue);}
+  #edubridge-preview .eb-avatar-large{width:58px;height:58px;font-size:18px;}
+  #edubridge-preview .eb-main{padding:27px 28px 24px;flex:1;min-width:0;}
+  #edubridge-preview .eb-eyebrow{font-size:11px;font-weight:600;letter-spacing:1.7px;color:var(--eb-purple);text-transform:uppercase;margin-bottom:7px;}
+  #edubridge-preview h1{font-size:25px;font-weight:650;letter-spacing:-.7px;line-height:1.25;}
+  #edubridge-preview .eb-subtitle{color:var(--eb-muted);font-size:12px;margin-top:7px;}
+  #edubridge-preview .eb-section-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:24px 0 12px;}
+  #edubridge-preview h2{font-size:15px;letter-spacing:-.2px;font-weight:600;}
+  #edubridge-preview h3{font-size:14px;font-weight:600;line-height:1.4;}
+  #edubridge-preview .eb-primary,#edubridge-preview .eb-secondary,#edubridge-preview .eb-danger{display:inline-flex;align-items:center;justify-content:center;gap:7px;border-radius:7px;padding:9px 13px;border:1px solid transparent;font-size:12px;font-weight:600;min-height:37px;line-height:1.3;}
+  #edubridge-preview .eb-primary{background:var(--eb-purple);color:var(--eb-purple-on);}
+  #edubridge-preview .eb-secondary{background:var(--eb-paper);border-color:var(--eb-line);}
+  #edubridge-preview .eb-danger{background:var(--eb-paper);color:var(--eb-red);border-color:var(--eb-line);}
+  #edubridge-preview .eb-link{border:0;background:transparent;color:var(--eb-purple);font-size:11px;font-weight:600;padding:4px 0;display:inline-flex;align-items:center;gap:5px;}
+  #edubridge-preview .eb-hero{display:flex;align-items:center;justify-content:space-between;gap:20px;background:var(--eb-purple-soft);border-radius:11px;padding:20px;margin-top:22px;}
+  #edubridge-preview .eb-hero h2{font-size:18px;max-width:300px;line-height:1.35;}
+  #edubridge-preview .eb-hero p{color:var(--eb-muted);font-size:11px;margin-top:5px;max-width:320px;}
+  #edubridge-preview .eb-hero .eb-primary{white-space:nowrap;}
+  #edubridge-preview .eb-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:18px;}
+  #edubridge-preview .eb-metric{display:flex;align-items:center;gap:10px;background:var(--eb-paper);border:1px solid var(--eb-line);border-radius:9px;padding:14px 13px;}
+  #edubridge-preview .eb-metric-icon{width:31px;height:31px;display:grid;place-items:center;background:var(--eb-soft);color:var(--eb-purple);border-radius:7px;flex-shrink:0;}
+  #edubridge-preview .eb-metric strong{font-size:22px;line-height:1.1;font-weight:650;display:block;}
+  #edubridge-preview .eb-metric small{font-size:11px;color:var(--eb-muted);display:block;margin-top:4px;}
+  #edubridge-preview .eb-session-list{display:grid;gap:10px;}
+  #edubridge-preview .eb-session{display:flex;align-items:center;gap:11px;background:var(--eb-paper);border:1px solid var(--eb-line);border-radius:9px;padding:15px;min-width:0;}
+  #edubridge-preview .eb-session-info{flex:1;min-width:0;}
+  #edubridge-preview .eb-session-info p{font-size:11px;color:var(--eb-muted);margin-top:2px;}
+  #edubridge-preview .eb-session-meta{font-size:11px;color:var(--eb-muted);margin-top:7px;display:flex;gap:10px;flex-wrap:wrap;}
+  #edubridge-preview .eb-badge{display:inline-flex;align-items:center;gap:5px;font-size:11px;line-height:1.3;padding:5px 8px;border-radius:5px;white-space:nowrap;background:var(--eb-soft);color:var(--eb-muted);font-weight:600;}
+  #edubridge-preview .eb-badge-confirmed{background:var(--eb-green-soft);color:var(--eb-green);}
+  #edubridge-preview .eb-badge-pending{background:var(--eb-amber-soft);color:var(--eb-amber);}
+  #edubridge-preview .eb-badge-declined,#edubridge-preview .eb-badge-cancelled{background:var(--eb-red-soft);color:var(--eb-red);}
+  #edubridge-preview .eb-next{padding:19px;}
+  #edubridge-preview .eb-next h3{font-size:16px;}
+  #edubridge-preview .eb-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
+  #edubridge-preview .eb-quick-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px;}
+  #edubridge-preview .eb-quick-action{border:1px solid var(--eb-line);border-radius:9px;background:var(--eb-paper);padding:13px;text-align:left;display:flex;align-items:center;gap:10px;}
+  #edubridge-preview .eb-quick-action>i,#edubridge-preview .eb-quick-action>svg{color:var(--eb-purple);}
+  #edubridge-preview .eb-quick-action strong{display:block;font-size:12px;font-weight:600;}
+  #edubridge-preview .eb-quick-action small{font-size:11px;color:var(--eb-muted);}
+  #edubridge-preview .eb-search-row{display:grid;grid-template-columns:minmax(0,1fr) 155px;gap:10px;margin:22px 0 15px;align-items:end;}
+  #edubridge-preview .eb-field-label{display:block;font-size:11px;font-weight:600;margin-bottom:6px;}
+  #edubridge-preview .eb-input,#edubridge-preview .eb-select,#edubridge-preview .eb-textarea{display:block;width:100%;min-width:0;border:1px solid var(--eb-line);border-radius:7px;padding:10px 11px;background:var(--eb-paper);color:var(--eb-ink);font-size:12px;line-height:1.5;}
+  #edubridge-preview .eb-input::placeholder,#edubridge-preview .eb-textarea::placeholder{color:var(--eb-muted);opacity:1;}
+  #edubridge-preview .eb-result-count{font-size:11px;color:var(--eb-muted);margin-bottom:12px;}
+  #edubridge-preview .eb-tutor-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;}
+  #edubridge-preview .eb-tutor-card{display:flex;flex-direction:column;border:1px solid var(--eb-line);background:var(--eb-paper);border-radius:11px;padding:18px 14px;min-width:0;}
+  #edubridge-preview .eb-tutor-card .eb-avatar{margin-bottom:12px;}
+  #edubridge-preview .eb-tutor-card h3{font-size:14px;}
+  #edubridge-preview .eb-tutor-card .eb-tutor-role{font-size:11px;color:var(--eb-muted);margin-top:3px;}
+  #edubridge-preview .eb-tags{display:flex;gap:5px;flex-wrap:wrap;margin:12px 0;}
+  #edubridge-preview .eb-tag{font-size:11px;border-radius:4px;background:var(--eb-purple-soft);color:var(--eb-purple);padding:3px 6px;}
+  #edubridge-preview .eb-tutor-bio{font-size:11px;color:var(--eb-muted);line-height:1.65;min-height:72px;}
+  #edubridge-preview .eb-rating{font-size:11px;display:flex;align-items:center;gap:5px;margin:15px 0;color:var(--eb-muted);}
+  #edubridge-preview .eb-rating>span{color:var(--eb-amber);font-size:13px;}
+  #edubridge-preview .eb-tutor-card .eb-secondary{margin-top:auto;width:100%;}
+  #edubridge-preview .eb-info-line{font-size:11px;line-height:1.7;color:var(--eb-muted);display:flex;gap:7px;margin-top:20px;align-items:center;}
+  #edubridge-preview .eb-info-line svg{width:14px;height:14px;}
+  #edubridge-preview .eb-back{margin-bottom:20px;}
+  #edubridge-preview .eb-booking-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:18px;align-items:start;margin-top:23px;}
+  #edubridge-preview .eb-profile-panel,#edubridge-preview .eb-booking-form{background:var(--eb-paper);border:1px solid var(--eb-line);border-radius:10px;padding:21px;}
+  #edubridge-preview .eb-profile-panel h2{font-size:18px;margin-top:14px;}
+  #edubridge-preview .eb-profile-panel>p{font-size:11px;color:var(--eb-muted);margin-top:7px;line-height:1.75;}
+  #edubridge-preview .eb-profile-detail{border-top:1px solid var(--eb-line);padding-top:14px;margin-top:16px;font-size:11px;}
+  #edubridge-preview .eb-profile-detail strong{font-size:11px;}
+  #edubridge-preview .eb-booking-form h2{margin-bottom:18px;}
+  #edubridge-preview .eb-form-field{margin-bottom:15px;}
+  #edubridge-preview .eb-fieldset{margin:0 0 15px;padding:0;border:0;min-width:0;}
+  #edubridge-preview .eb-fieldset legend{padding:0;}
+  #edubridge-preview .eb-slots{display:grid;grid-template-columns:1fr 1fr;gap:7px;}
+  #edubridge-preview .eb-slot{position:relative;display:flex;align-items:center;gap:6px;border:1px solid var(--eb-line);border-radius:7px;padding:9px 8px;font-size:11px;}
+  #edubridge-preview .eb-slot:has(input:checked){border-color:var(--eb-purple);background:var(--eb-purple-soft);color:var(--eb-purple);}
+  #edubridge-preview .eb-slot input{accent-color:var(--eb-purple);margin:0;flex-shrink:0;}
+  #edubridge-preview .eb-slot span{display:block;}
+  #edubridge-preview .eb-slot small{display:block;font-size:11px;color:var(--eb-muted);}
+  #edubridge-preview .eb-booking-form .eb-primary{width:100%;}
+  #edubridge-preview .eb-booking-note{font-size:11px;color:var(--eb-muted);line-height:1.65;margin-top:10px;}
+  #edubridge-preview .eb-form-error{color:var(--eb-red);font-size:11px;margin:0 0 12px;}
+  #edubridge-preview .eb-session-tabs{display:flex;gap:4px;padding:4px;border:1px solid var(--eb-line);background:var(--eb-soft);border-radius:8px;width:fit-content;max-width:100%;margin:22px 0 17px;}
+  #edubridge-preview .eb-session-tabs button{padding:8px 14px;border:0;border-radius:5px;background:transparent;font-size:11px;color:var(--eb-muted);}
+  #edubridge-preview .eb-session-tabs button[aria-selected=true]{background:var(--eb-paper);color:var(--eb-ink);box-shadow:0 1px 3px #0000000d;}
+  #edubridge-preview .eb-session-detail{display:block;}
+  #edubridge-preview .eb-session-detail-top{display:flex;align-items:center;gap:11px;}
+  #edubridge-preview .eb-session-detail .eb-session-meta{margin-top:10px;}
+  #edubridge-preview .eb-session-bottom{margin-top:14px;padding-top:13px;border-top:1px solid var(--eb-line);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;}
+  #edubridge-preview .eb-session-bottom p{font-size:11px;color:var(--eb-muted);}
+  #edubridge-preview .eb-request-card{background:var(--eb-paper);border:1px solid var(--eb-line);border-radius:9px;padding:17px;}
+  #edubridge-preview .eb-request-top{display:flex;align-items:center;gap:10px;}
+  #edubridge-preview .eb-request-topic{font-size:11px;color:var(--eb-muted);margin:13px 0!important;padding:10px 12px;background:var(--eb-bg);border-radius:6px;}
+  #edubridge-preview .eb-request-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;}
+  #edubridge-preview .eb-empty{padding:32px 16px;color:var(--eb-muted);text-align:center;background:var(--eb-paper);border:1px dashed var(--eb-line);border-radius:9px;font-size:12px;}
+  #edubridge-preview .eb-notice{display:flex;align-items:start;gap:9px;background:var(--eb-green-soft);border-radius:8px;padding:13px 15px;margin:17px 0;color:var(--eb-green);font-size:11px;}
+  #edubridge-preview .eb-toast{margin:0 28px 18px;padding:12px 14px;background:var(--eb-purple-soft);color:var(--eb-purple);font-size:12px;border-radius:8px;}
+  #edubridge-preview .eb-footer{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;border-top:1px solid var(--eb-line);padding:13px 28px;color:var(--eb-muted);font-size:11px;}
+  #edubridge-preview .eb-preview-caption{text-align:center;margin-top:10px;font-size:11px;}
+  #edubridge-preview .eb-auth-form{max-width:420px;margin:8px auto;background:var(--eb-paper);border:1px solid var(--eb-line);border-radius:10px;padding:24px;}
+  #edubridge-preview .eb-auth-form h1{font-size:23px;}
+  #edubridge-preview .eb-auth-form .eb-subtitle{margin-bottom:22px;}
+  #edubridge-preview .eb-auth-form>.eb-primary{width:100%;}
+  #edubridge-preview .eb-auth-footer{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px;margin-top:18px;font-size:12px;color:var(--eb-muted);}
+  #edubridge-preview .eb-auth-footer .eb-link{font-size:12px;}
+  #edubridge-preview .eb-auth-hint{font-size:11px;color:var(--eb-muted);margin-top:6px;}
+  @media(max-width:560px){#edubridge-preview .eb-auth-form{padding:18px;}}
+  #edubridge-preview.eb-wireframe{--eb-ink:light-dark(#30333a,#edf0f4);--eb-muted:light-dark(#71747c,#aeb5c0);--eb-line:light-dark(#cdd0d5,#4c5462);--eb-bg:light-dark(#f1f2f4,#1c2129);--eb-paper:light-dark(#fff,#262c36);--eb-soft:light-dark(#e6e7eb,#353d49);--eb-purple:light-dark(#525761,#b9c0cc);--eb-purple-soft:light-dark(#e5e6ea,#353d49);--eb-purple-on:light-dark(#fff,#202631);--eb-blue:light-dark(#525761,#c7cbd3);--eb-green:light-dark(#525761,#c7cbd3);--eb-green-soft:light-dark(#e6e7eb,#353d49);--eb-amber:light-dark(#525761,#c7cbd3);--eb-amber-soft:light-dark(#e6e7eb,#353d49);--eb-red:light-dark(#525761,#c7cbd3);--eb-red-soft:light-dark(#e6e7eb,#353d49);}
+  #edubridge-preview.eb-wireframe .eb-product *{box-shadow:none;border-radius:2px;}
+  #edubridge-preview.eb-wireframe .eb-brand-mark,#edubridge-preview.eb-wireframe .eb-sdg{background:var(--eb-purple);color:var(--eb-purple-on);}
+  #edubridge-preview.eb-wireframe .eb-avatar{border-radius:50%;background:var(--eb-soft);}
+  @media(max-width:850px){
+    #edubridge-preview .eb-product{grid-template-columns:148px minmax(0,1fr);}
+    #edubridge-preview .eb-brand{gap:6px;margin-left:0;margin-right:0;}
+    #edubridge-preview .eb-brand strong{font-size:15px;}
+    #edubridge-preview .eb-brand strong span{font-size:11px;letter-spacing:.6px;}
+    #edubridge-preview .eb-main{padding:24px 20px;}
+    #edubridge-preview .eb-topbar{padding:15px 20px;}
+    #edubridge-preview .eb-tutor-grid{grid-template-columns:1fr 1fr;}
+    #edubridge-preview .eb-tutor-card:last-child{grid-column:1/-1;}
+    #edubridge-preview .eb-tutor-card:last-child .eb-tutor-bio{min-height:0;}
+    #edubridge-preview .eb-hero{padding:16px;flex-wrap:wrap;gap:13px;}
+    #edubridge-preview .eb-metric{padding:12px 10px;gap:7px;}
+    #edubridge-preview .eb-metric-icon{display:none;}
+    #edubridge-preview .eb-metric small{font-size:11px;}
+    #edubridge-preview .eb-booking-grid{grid-template-columns:1fr;}
+    #edubridge-preview .eb-profile-panel{display:grid;grid-template-columns:58px 1fr;column-gap:15px;}
+    #edubridge-preview .eb-profile-panel h2{margin-top:0;align-self:center;}
+    #edubridge-preview .eb-profile-panel>p,#edubridge-preview .eb-profile-panel>.eb-tags,#edubridge-preview .eb-profile-panel>.eb-rating,#edubridge-preview .eb-profile-panel>.eb-profile-detail{grid-column:1/-1;}
+    #edubridge-preview .eb-toast{margin-left:20px;margin-right:20px;}
+  }
+  @media(max-width:560px){
+    #edubridge-preview .eb-preview-bar{padding-right:0;}
+    #edubridge-preview .eb-preview-bar>div:first-child{gap:6px;}
+    #edubridge-preview .eb-preview-note{font-size:11px;}
+    #edubridge-preview .eb-flow{grid-template-columns:1fr 1fr;gap:6px;}
+    #edubridge-preview .eb-flow button{font-size:11px;padding:10px 8px;gap:7px;}
+    #edubridge-preview .eb-product{grid-template-columns:1fr;min-height:0;}
+    #edubridge-preview .eb-sidebar{padding:13px 13px 10px;border-right:0;border-bottom:1px solid var(--eb-line);}
+    #edubridge-preview .eb-brand{margin:0 0 13px;}
+    #edubridge-preview .eb-brand strong{font-size:17px;}
+    #edubridge-preview .eb-brand strong span{font-size:11px;}
+    #edubridge-preview .eb-sidebar-footer,#edubridge-preview .eb-workspace-label{display:none;}
+    #edubridge-preview #eb-nav{display:flex;gap:4px;}
+    #edubridge-preview #eb-nav button{justify-content:center;flex:1;padding:10px 4px;font-size:11px;gap:5px;}
+    #edubridge-preview #eb-nav button svg{width:14px;height:14px;}
+    #edubridge-preview .eb-topbar{min-height:49px;padding:10px 14px;gap:7px;}
+    #edubridge-preview .eb-breadcrumb{font-size:11px;}
+    #edubridge-preview .eb-breadcrumb span{margin:0 4px;}
+    #edubridge-preview .eb-account{font-size:11px;gap:5px;}
+    #edubridge-preview .eb-avatar-small{width:24px;height:24px;font-size:11px;}
+    #edubridge-preview .eb-main{padding:21px 14px;}
+    #edubridge-preview h1{font-size:23px;}
+    #edubridge-preview .eb-eyebrow{font-size:11px;}
+    #edubridge-preview .eb-hero{padding:17px;margin-top:18px;}
+    #edubridge-preview .eb-hero h2{font-size:17px;}
+    #edubridge-preview .eb-metrics{gap:6px;}
+    #edubridge-preview .eb-metric{padding:12px 7px;}
+    #edubridge-preview .eb-metric strong{font-size:21px;}
+    #edubridge-preview .eb-metric small{font-size:11px;}
+    #edubridge-preview .eb-session{padding:12px;gap:8px;flex-wrap:wrap;}
+    #edubridge-preview .eb-next{padding:14px;}
+    #edubridge-preview .eb-next h3{font-size:14px;}
+    #edubridge-preview .eb-session>.eb-badge{margin-left:48px;}
+    #edubridge-preview .eb-session-detail-top{flex-wrap:wrap;gap:8px;}
+    #edubridge-preview .eb-session-detail-top>.eb-badge{margin-left:48px;}
+    #edubridge-preview .eb-quick-actions{grid-template-columns:1fr;}
+    #edubridge-preview .eb-search-row{grid-template-columns:1fr;gap:12px;}
+    #edubridge-preview .eb-tutor-grid{grid-template-columns:1fr;}
+    #edubridge-preview .eb-tutor-card{padding:18px;}
+    #edubridge-preview .eb-tutor-card .eb-tutor-bio{min-height:0;}
+    #edubridge-preview .eb-tutor-card:last-child{grid-column:auto;}
+    #edubridge-preview .eb-tutor-card .eb-avatar{width:44px;height:44px;}
+    #edubridge-preview .eb-footer{padding:13px 14px;font-size:11px;}
+    #edubridge-preview .eb-primary,#edubridge-preview .eb-secondary,#edubridge-preview .eb-danger{min-height:40px;}
+    #edubridge-preview .eb-profile-panel,#edubridge-preview .eb-booking-form{padding:17px;}
+    #edubridge-preview .eb-session-tabs{width:100%;}
+    #edubridge-preview .eb-session-tabs button{flex:1;padding:9px 10px;font-size:11px;}
+    #edubridge-preview .eb-request-top{flex-wrap:wrap;}
+    #edubridge-preview .eb-request-bottom .eb-actions{width:100%;}
+    #edubridge-preview .eb-request-bottom .eb-actions button{flex:1;}
+    #edubridge-preview .eb-toast{margin-left:14px;margin-right:14px;}
+  }
+  @media(pointer:coarse){#edubridge-preview button,#edubridge-preview .eb-slot{min-height:44px;}#edubridge-preview input,#edubridge-preview select,#edubridge-preview textarea{font-size:16px;}}
+</style>
+<script>
+(()=>{
+  const root=document.getElementById('edubridge-preview');
+  const content=root.querySelector('#eb-content');
+  const tutors=[
+    {id:'sarah',name:'Sarah Johnson',initials:'SJ',subjects:['Mathematics','Calculus'],bio:'Patient, focused help with school mathematics and problem-solving.',rating:'4.8',sessions:45},
+    {id:'michael',name:'Michael Chen',initials:'MC',subjects:['Physics','Chemistry'],bio:'Build your confidence in science, one clear explanation at a time.',rating:'4.8',sessions:45},
+    {id:'emily',name:'Emily Rodriguez',initials:'ER',subjects:['English','Literature'],bio:'Support with writing, reading comprehension and finding your voice.',rating:'4.8',sessions:45}
+  ];
+  const slots=[{id:'fri',day:'Fri, 4 Dec',time:'7:00–8:00 PM'},{id:'sat',day:'Sat, 5 Dec',time:'7:00–8:00 PM'}];
+  let state={screen:'login',mode:'wireframe',sessionTab:'upcoming',profile:null,request:null,james:'Pending',review:null};
+  let registrationStudentId='';
+  function applySaved(saved){
+    if(!saved||typeof saved!=='object')return;
+    const s=saved.privateContent;
+    if(s&&['login','teacher-login','register','dashboard','browse','sessions','tutor'].includes(s.screen))state.screen=s.screen;
+    if(s&&['wireframe','prototype'].includes(s.mode))state.mode=s.mode;
+    if(s&&['upcoming','completed'].includes(s.sessionTab))state.sessionTab=s.sessionTab;
+    if(s&&s.request&&tutors.some(t=>t.id===s.request.tutor)&&slots.some(t=>t.id===s.request.slot)&&['Pending','Confirmed','Declined','Cancelled'].includes(s.request.status))state.request={...s.request,topic:String(s.request.topic||'').slice(0,300)};
+    if(s&&['Pending','Confirmed','Declined'].includes(s.james))state.james=s.james;
+  }
+  applySaved(window.openai?.widgetState);
+  function persist(){const api=window.openai;if(api?.setWidgetState)api.setWidgetState({modelContent:{screen:state.screen,fidelity:state.mode,bookingStatus:state.request?.status||'No new booking'},privateContent:{screen:state.screen,mode:state.mode,sessionTab:state.sessionTab,request:state.request,james:state.james}})?.catch(()=>{});}
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const icon=n=>`<i data-lucide="${n}" aria-hidden="true"></i>`;
+  const primary=(text,attrs='')=>`<button type="button" class="eb-primary cursor-interaction" ${attrs}>${text}</button>`;
+  const secondary=(text,attrs='')=>`<button type="button" class="eb-secondary cursor-interaction" ${attrs}>${text}</button>`;
+  const badge=status=>`<span class="eb-badge eb-badge-${status.toLowerCase()}">${status==='Pending'?'Awaiting tutor':status}</span>`;
+  const avatar=(initials,extra='')=>`<span class="eb-avatar ${extra}">${initials}</span>`;
+  const heading=(eyebrow,title,subtitle)=>`<div class="eb-eyebrow">${eyebrow}</div><h1>${title}</h1><p class="eb-subtitle">${subtitle}</p>`;
+  const metric=(value,label,n)=>`<div class="eb-metric"><span class="eb-metric-icon">${icon(n)}</span><div><strong>${value}</strong><small>${label}</small></div></div>`;
+  function go(screen){state.screen=screen;state.profile=null;state.review=null;render();persist();}
+  function toast(message){const t=root.querySelector('#eb-toast');t.textContent=message;t.hidden=false;}
+  function studentLogin(teacher=false){const role=teacher?'Teacher':'Student';return `<form class="eb-auth-form" id="eb-login-form" novalidate>${heading(`${role.toUpperCase()} ACCESS`,`${role} login`,teacher?'Log in to manage your tutoring sessions.':'Log in to continue your learning journey.')}<div class="eb-form-field"><label class="eb-field-label" for="eb-login-id">${role} ID</label><input class="eb-input" id="eb-login-id" type="text" name="${teacher?'teacher':'student'}-id" autocomplete="username" maxlength="40" placeholder="Enter your ${role.toLowerCase()} ID" value="${teacher?'':esc(registrationStudentId)}" required></div><div class="eb-form-field"><label class="eb-field-label" for="eb-login-password">Password</label><input class="eb-input" id="eb-login-password" type="password" name="password" autocomplete="current-password" placeholder="Enter your password" required></div><p class="eb-form-error" id="eb-auth-error" role="alert" hidden></p><button type="button" class="eb-primary cursor-interaction" data-action="${teacher?'teacher':'student'}-login">Log in ${icon('arrow-right')}</button><div class="eb-auth-footer">${teacher?'<span>Are you a student?</span><button type="button" class="eb-link cursor-interaction" data-go="login">Student login</button>':'<span>New to Smart Education?</span><button type="button" class="eb-link cursor-interaction" data-go="register">Create an account</button>'}</div></form>`;}
+  function studentRegistration(){return `<form class="eb-auth-form" id="eb-register-form" novalidate>${heading('START LEARNING','Create a student account','Join Smart Education and find the support you need.')}<div class="eb-form-field"><label class="eb-field-label" for="eb-register-name">Full name</label><input class="eb-input" id="eb-register-name" type="text" name="name" autocomplete="name" maxlength="80" placeholder="Enter your full name" required></div><div class="eb-form-field"><label class="eb-field-label" for="eb-register-id">Student ID</label><input class="eb-input" id="eb-register-id" type="text" name="student-id" autocomplete="username" maxlength="40" placeholder="Enter your student ID" required></div><div class="eb-form-field"><label class="eb-field-label" for="eb-register-email">Email address</label><input class="eb-input" id="eb-register-email" type="email" name="email" autocomplete="email" placeholder="student@example.com" required></div><div class="eb-form-field"><label class="eb-field-label" for="eb-register-password">Password</label><input class="eb-input" id="eb-register-password" type="password" name="password" autocomplete="new-password" minlength="8" placeholder="Create a password" required><p class="eb-auth-hint">Use at least 8 characters.</p></div><div class="eb-form-field"><label class="eb-field-label" for="eb-register-confirm">Confirm password</label><input class="eb-input" id="eb-register-confirm" type="password" name="confirm-password" autocomplete="new-password" placeholder="Enter your password again" required></div><p class="eb-form-error" id="eb-auth-error" role="alert" hidden></p><button type="button" class="eb-primary cursor-interaction" data-action="student-register">Create account ${icon('arrow-right')}</button><div class="eb-auth-footer"><span>Already have an account?</span><button type="button" class="eb-link cursor-interaction" data-go="login">Log in</button></div></form>`;}
+  function submitStudentAccess(register=false){
+    const error=root.querySelector('#eb-auth-error');
+    const teacher=state.screen==='teacher-login';
+    const id=root.querySelector(register?'#eb-register-id':'#eb-login-id');
+    const email=register?root.querySelector('#eb-register-email'):null;
+    const password=root.querySelector(register?'#eb-register-password':'#eb-login-password');
+    let problem='';
+    if(register&&!root.querySelector('#eb-register-name').value.trim())problem='Please enter your full name.';
+    else if(!id.value.trim())problem=teacher?'Please enter your teacher ID.':'Please enter your student ID.';
+    else if(register&&(!email.value.trim()||!email.validity.valid))problem='Please enter a valid email address.';
+    else if(!password.value)problem='Please enter your password.';
+    else if(register&&password.value.length<8)problem='Your password must contain at least 8 characters.';
+    else if(register&&password.value!==root.querySelector('#eb-register-confirm').value)problem='The passwords do not match.';
+    if(problem){error.textContent=problem;error.hidden=false;return;}
+    if(register){registrationStudentId=id.value.trim();go('login');toast('Registration complete. Please log in to continue.');}
+    else{registrationStudentId='';go(teacher?'tutor':'dashboard');}
+  }
+  function upcoming(){
+    const list=[{name:'Sarah Johnson',initials:'SJ',subject:'Mathematics',topic:'Quadratic equations',date:'Thu, 3 Dec',time:'7:00–8:00 PM',status:'Confirmed'}, {name:'Michael Chen',initials:'MC',subject:'Physics',topic:'Forces and motion',date:'Fri, 4 Dec',time:'4:00–5:00 PM',status:'Pending'}];
+    if(state.request){const r=state.request,t=tutors.find(x=>x.id===r.tutor),s=slots.find(x=>x.id===r.slot);list.unshift({name:t.name,initials:t.initials,subject:r.subject,topic:r.topic,date:s.day,time:s.time,status:r.status,isNew:true});}
+    return list;
+  }
+  function row(s,detail=false){return `<article class="eb-session ${detail?'eb-session-detail':''}">${detail?'<div class="eb-session-detail-top">':''}${avatar(s.initials)}<div class="eb-session-info"><h3>${esc(s.name)}</h3><p>${esc(s.subject)}${detail?` · ${esc(s.topic)}`:''}</p><div class="eb-session-meta"><span>${s.date}</span><span>${s.time}</span></div></div>${badge(s.status)}${detail?`</div><div class="eb-session-bottom"><p>${s.status==='Pending'?'Your request has been sent. Your tutor will confirm the time.':s.status==='Confirmed'?'Confirmed. Session access details will be shared by your tutor.':s.status==='Declined'?'Your tutor cannot make this time. Please request another slot.':'This request has been cancelled.'}</p>${s.isNew&&s.status==='Pending'?secondary('Cancel request','data-action="cancel-request"'):''}${s.status==='Declined'?secondary('Find another tutor','data-go="browse"'):''}</div>`:''}</article>`;}
+  function dashboard(){
+    const list=upcoming().filter(s=>!['Cancelled','Declined'].includes(s.status));
+    return `${heading('YOUR LEARNING JOURNEY','Welcome back, Aina.','A little support can make a big difference.')}<section class="eb-hero"><div><h2>Your next breakthrough<br>starts with a conversation.</h2><p>Find a tutor who can help you understand, practise and grow.</p></div>${primary(`Find a tutor ${icon('arrow-right')}`,'data-go="browse"')}</section><div class="eb-metrics">${metric(list.length,'Upcoming sessions','calendar-days')}${metric(4,'Completed sessions','book-open')}${metric(3,'Active tutors','users')}</div><div class="eb-section-heading"><h2>Upcoming sessions</h2><button type="button" class="eb-link cursor-interaction" data-go="sessions">View all ${icon('arrow-right')}</button></div><div class="eb-session-list">${list.slice(0,2).map(s=>row(s)).join('')}</div><div class="eb-quick-actions"><button type="button" class="eb-quick-action cursor-interaction" data-go="browse">${icon('search')}<div><strong>Browse tutors</strong><small>Find the right support for you</small></div></button><button type="button" class="eb-quick-action cursor-interaction" data-go="sessions">${icon('calendar-days')}<div><strong>My sessions</strong><small>Keep your learning on track</small></div></button></div>`;
+  }
+  function tutorCard(t){return `<article class="eb-tutor-card">${avatar(t.initials,t.id==='michael'?'eb-avatar-blue':'')}<h3>${t.name}</h3><p class="eb-tutor-role">${t.subjects[0]} tutor</p><div class="eb-tags">${t.subjects.map(s=>`<span class="eb-tag">${s}</span>`).join('')}</div><p class="eb-tutor-bio">${t.bio}</p><div class="eb-rating"><span aria-label="Rating">★</span><strong>${t.rating}</strong><span style="color:var(--eb-muted);font-size:11px">· ${t.sessions} sessions</span></div>${secondary(`View profile ${icon('arrow-up-right')}`,`data-profile="${t.id}"`)}</article>`;}
+  function browse(){return `${heading('FIND YOUR SUPPORT','Find your perfect tutor.','Connect with a tutor who understands what you need.')}<div class="eb-search-row"><label><span class="eb-field-label">Search tutors</span><input class="eb-input" id="eb-search" type="search" placeholder="Name or subject…" autocomplete="off"></label><label><span class="eb-field-label">Subject</span><select class="eb-select" id="eb-subject-filter"><option value="">All subjects</option>${['Mathematics','Physics','Chemistry','English','Literature','Calculus'].map(s=>`<option>${s}</option>`).join('')}</select></label></div><div class="eb-result-count" id="eb-results" role="status">3 tutors available</div><div class="eb-tutor-grid" id="eb-tutors">${tutors.map(tutorCard).join('')}</div><div class="eb-info-line">${icon('leaf')}<span>Lightweight profiles. No video downloads needed to find support.</span></div>`;}
+  function booking(){
+    const t=tutors.find(t=>t.id===state.profile);
+    return `<button type="button" class="eb-link eb-back cursor-interaction" data-action="back-browse">${icon('arrow-left')} Back to tutors</button>${heading('MEET YOUR TUTOR','Good support starts here.','Choose a time and tell your tutor what you need help with.')}<div class="eb-booking-grid"><section class="eb-profile-panel" aria-label="Tutor profile">${avatar(t.initials,'eb-avatar-large')}<h2>${t.name}</h2><p>${t.bio}</p><div class="eb-tags">${t.subjects.map(s=>`<span class="eb-tag">${s}</span>`).join('')}</div><div class="eb-rating"><span>★</span><strong>${t.rating}</strong> · ${t.sessions} completed sessions</div><div class="eb-profile-detail"><strong>A focused, 1-to-1 session</strong><p>Bring a question, a topic or a problem you would like to work through.</p></div></section><form class="eb-booking-form" id="eb-booking-form" novalidate><h2>Request a session</h2><div class="eb-form-field"><label class="eb-field-label" for="eb-book-subject">Subject</label><select class="eb-select" id="eb-book-subject">${t.subjects.map(s=>`<option>${s}</option>`).join('')}</select></div><fieldset class="eb-fieldset"><legend class="eb-field-label">Choose a time · MYT (UTC+8)</legend><div class="eb-slots">${slots.map((s,i)=>`<label class="eb-slot cursor-interaction"><input type="radio" name="eb-slot" value="${s.id}" ${i===0?'checked':''}><span>${s.day}<small>${s.time}</small></span></label>`).join('')}</div></fieldset><div class="eb-form-field"><label class="eb-field-label" for="eb-topic">What would you like help with?</label><textarea class="eb-textarea" id="eb-topic" rows="3" maxlength="300" placeholder="e.g. Solving quadratic equations" required></textarea></div><p class="eb-form-error" id="eb-book-error" role="alert" hidden></p><button type="button" class="eb-primary cursor-interaction" data-action="send-request">Send session request ${icon('arrow-right')}</button><p class="eb-booking-note">Your tutor will review the request. The session is confirmed after they accept.</p></form></div>`;
+  }
+  const completed=[{name:'Emily Rodriguez',subject:'English',initials:'ER',date:'Tue, 1 Dec'},{name:'David Park',subject:'Computer Science',initials:'DP',date:'Mon, 30 Nov'},{name:'Lisa Anderson',subject:'Biology',initials:'LA',date:'Sat, 28 Nov'},{name:'James Wilson',subject:'Chemistry',initials:'JW',date:'Fri, 27 Nov'}];
+  function sessions(){
+    const list=upcoming();
+    return `${heading('MAKE TIME TO LEARN','My sessions.','Your requests, upcoming sessions and learning history in one place.')}${state.request?.status==='Pending'?`<div class="eb-notice" style="background:var(--eb-amber-soft);color:var(--eb-amber)">${icon('clock-3')}<span>Request sent to ${tutors.find(t=>t.id===state.request.tutor).name}. Waiting for tutor confirmation.</span></div>`:''}<div class="eb-session-tabs" role="tablist" aria-label="Session list"><button type="button" role="tab" class="cursor-interaction" id="eb-tab-upcoming" aria-controls="eb-session-panel" aria-selected="${state.sessionTab==='upcoming'}" data-session-tab="upcoming">Upcoming (${list.filter(s=>!['Declined','Cancelled'].includes(s.status)).length})</button><button type="button" role="tab" class="cursor-interaction" id="eb-tab-completed" aria-controls="eb-session-panel" aria-selected="${state.sessionTab==='completed'}" data-session-tab="completed">Completed (4)</button></div><div id="eb-session-panel" role="tabpanel" aria-labelledby="eb-tab-${state.sessionTab}" class="eb-session-list">${state.sessionTab==='upcoming'?list.map(s=>row(s,true)).join(''):completed.map(s=>`<article class="eb-session">${avatar(s.initials)}<div class="eb-session-info"><h3>${s.name}</h3><p>${s.subject}</p><div class="eb-session-meta">${s.date}</div></div>${badge('Completed')}</article>`).join('')}</div>`;
+  }
+  function requestCard(name,initials,subject,date,time,topic,key){return `<article class="eb-request-card"><div class="eb-request-top">${avatar(initials)}<div class="eb-session-info"><h3>${name}</h3><p>${subject} · Form 4 student</p></div><span class="eb-badge eb-badge-pending">New request</span></div><p class="eb-request-topic">“${esc(topic)}”</p><div class="eb-request-bottom"><div class="eb-session-meta"><span>${date}</span><span>${time}</span></div><div class="eb-actions">${secondary('Decline',`data-decision="Declined" data-request="${key}"`)}${primary(`Accept request ${icon('check')}`,`data-decision="Confirmed" data-request="${key}"`)}</div></div></article>`;}
+  function tutorDashboard(){
+    const newRequest=state.request?.status==='Pending',requests=(state.james==='Pending'?1:0)+(newRequest?1:0);
+    let cards='';
+    if(newRequest){const r=state.request,s=slots.find(x=>x.id===r.slot);cards+=requestCard('Aina Rahman','AR',r.subject,s.day,s.time,r.topic,'aina');}
+    if(state.james==='Pending')cards+=requestCard('James Liu','JL','Mathematics','Sat, 5 Dec','4:00–5:00 PM','I need help understanding simultaneous equations.','james');
+    const booked=state.request?.status==='Confirmed';
+    return `${heading('YOUR TIME MAKES A DIFFERENCE',`Welcome back, ${state.request?tutors.find(t=>t.id===state.request.tutor).name.split(' ')[0]:'Sarah'}.`,'A focused conversation can open up a world of possibility.')}<div class="eb-metrics">${metric(requests,'New requests','inbox')}${metric(1+(booked?1:0)+(state.james==='Confirmed'?1:0),'Upcoming sessions','calendar-days')}${metric(45,'Sessions completed','book-open')}</div><div class="eb-section-heading"><h2>Session requests</h2><span class="eb-badge">${requests} pending</span></div><div class="eb-session-list">${cards||'<div class="eb-empty">All caught up. No requests waiting for review.</div>'}</div><div class="eb-section-heading"><h2>Upcoming sessions</h2></div><div class="eb-session-list">${booked?row({name:'Aina Rahman',initials:'AR',subject:state.request.subject,date:slots.find(x=>x.id===state.request.slot).day,time:slots.find(x=>x.id===state.request.slot).time,status:'Confirmed'}):''}${state.james==='Confirmed'?row({name:'James Liu',initials:'JL',subject:'Mathematics',date:'Sat, 5 Dec',time:'4:00–5:00 PM',status:'Confirmed'}):''}${row({name:'Sophia Reyes',initials:'SR',subject:'Mathematics',date:'Thu, 3 Dec',time:'5:00–6:00 PM',status:'Confirmed'})}</div>`;
+  }
+  function render(){
+    root.classList.toggle('eb-wireframe',state.mode==='wireframe');
+    root.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===state.mode)));
+    root.querySelectorAll('[data-screen]').forEach(b=>b.setAttribute('aria-current',b.dataset.screen===state.screen?'page':'false'));
+    const isTutor=state.screen==='tutor',isAccess=['login','teacher-login','register'].includes(state.screen),labels={login:'Student login','teacher-login':'Teacher login',register:'Student registration',dashboard:'Dashboard',browse:state.profile?'Tutor profile':'Browse tutors',sessions:'My sessions',tutor:'Dashboard'};
+    root.querySelector('#eb-workspace-label').textContent=isAccess?(state.screen==='teacher-login'?'TEACHER ACCESS':'STUDENT ACCESS'):isTutor?'TUTOR WORKSPACE':'STUDENT WORKSPACE';
+    root.querySelector('#eb-breadcrumb').innerHTML=`${isAccess?'Smart Education':`${isTutor?'Tutor':'Student'} workspace`} <span>/</span> ${labels[state.screen]}`;
+    root.querySelector('.eb-account').hidden=isAccess;
+    const tutorName=state.request?tutors.find(t=>t.id===state.request.tutor):tutors[0];
+    root.querySelector('#eb-account-name').textContent=isTutor?tutorName.name:'Aina Rahman';
+    root.querySelector('#eb-account-avatar').textContent=isTutor?tutorName.initials:'AR';
+    const nav=isAccess?[['login','log-in','Student login'],['teacher-login','log-in','Teacher login'],['register','user-plus','Student registration']]:isTutor?[['tutor','layout-dashboard','Dashboard']]:[['dashboard','layout-dashboard','Dashboard'],['browse','search','Browse tutors'],['sessions','calendar-days','My sessions']];
+    root.querySelector('#eb-nav').innerHTML=nav.map(([screen,i,label])=>`<button type="button" class="cursor-interaction" data-go="${screen}" ${screen===state.screen?'aria-current="page"':''}>${icon(i)}${label}</button>`).join('');
+    content.innerHTML=state.screen==='login'?studentLogin():state.screen==='teacher-login'?studentLogin(true):state.screen==='register'?studentRegistration():state.screen==='dashboard'?dashboard():state.screen==='browse'?(state.profile?booking():browse()):state.screen==='sessions'?sessions():tutorDashboard();
+    root.querySelector('#eb-toast').hidden=true;
+    const captions={login:'01 / 07 · Student login','teacher-login':'02 / 07 · Teacher login',register:'03 / 07 · Student registration',dashboard:'04 / 07 · Student dashboard',browse:state.profile?'05 / 07 · Tutor profile & session request':'05 / 07 · Find a tutor',sessions:'06 / 07 · My sessions',tutor:'07 / 07 · Tutor dashboard'};
+    root.querySelector('#eb-caption').textContent=captions[state.screen]+(state.mode==='wireframe'?' · Low fidelity':' · High fidelity');
+    if(globalThis.lucide)globalThis.lucide.createIcons({attrs:{width:17,height:17}});
+  }
+  root.addEventListener('click',event=>{
+    const b=event.target.closest('button');if(!b||!root.contains(b))return;
+    if(b.dataset.screen){go(b.dataset.screen);return;}
+    if(b.dataset.go){go(b.dataset.go);return;}
+    if(b.dataset.action==='student-login'){submitStudentAccess();return;}
+    if(b.dataset.action==='teacher-login'){submitStudentAccess();return;}
+    if(b.dataset.action==='student-register'){submitStudentAccess(true);return;}
+    if(b.dataset.mode){state.mode=b.dataset.mode;root.classList.toggle('eb-wireframe',state.mode==='wireframe');root.querySelectorAll('[data-mode]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.mode===state.mode)));root.querySelector('#eb-caption').textContent=root.querySelector('#eb-caption').textContent.replace(/ · (Low|High) fidelity$/,'')+(state.mode==='wireframe'?' · Low fidelity':' · High fidelity');persist();return;}
+    if(b.dataset.profile){state.profile=b.dataset.profile;render();return;}
+    if(b.dataset.action==='send-request'){submitBooking();return;}
+    if(b.dataset.action==='back-browse'){state.profile=null;render();return;}
+    if(b.dataset.sessionTab){state.sessionTab=b.dataset.sessionTab;render();persist();return;}
+    if(b.dataset.action==='cancel-request'&&state.request){state.request.status='Cancelled';render();toast('Request cancelled. You can find a different time with your tutor.');persist();return;}
+    if(b.dataset.decision){const status=b.dataset.decision;if(b.dataset.request==='aina'&&state.request)state.request.status=status;else state.james=status;render();toast(status==='Confirmed'?'Session confirmed. The student can see the updated status in My sessions.':'Request declined. The student can choose another time.');persist();}
+  });
+  root.addEventListener('input',event=>{if(event.target.id==='eb-search')filterTutors();if(event.target.id==='eb-topic'&&event.target.value.trim().length>=5)root.querySelector('#eb-book-error').hidden=true;});
+  root.addEventListener('change',event=>{if(event.target.id==='eb-subject-filter')filterTutors();});
+  function filterTutors(){const q=root.querySelector('#eb-search').value.toLowerCase().trim(),subject=root.querySelector('#eb-subject-filter').value;const results=tutors.filter(t=>(!subject||t.subjects.includes(subject))&&(!q||(t.name+' '+t.subjects.join(' ')).toLowerCase().includes(q)));root.querySelector('#eb-tutors').innerHTML=results.length?results.map(tutorCard).join(''):'<div class="eb-empty" style="grid-column:1/-1">No tutors match. Try another name or subject.</div>';root.querySelector('#eb-results').textContent=`${results.length} tutor${results.length===1?'':'s'} available`;if(globalThis.lucide)globalThis.lucide.createIcons({attrs:{width:17,height:17}});}
+  function submitBooking(){const topic=root.querySelector('#eb-topic').value.trim(),err=root.querySelector('#eb-book-error');if(topic.length<5){err.textContent='Please describe what you need help with (at least 5 characters).';err.hidden=false;return;}state.request={tutor:state.profile,subject:root.querySelector('#eb-book-subject').value,slot:root.querySelector('input[name="eb-slot"]:checked').value,topic,status:'Pending'};state.sessionTab='upcoming';go('sessions');}
+  root.addEventListener('submit',event=>{if(event.target.id==='eb-booking-form'){event.preventDefault();submitBooking();}else if(['eb-login-form','eb-register-form'].includes(event.target.id)){event.preventDefault();submitStudentAccess(event.target.id==='eb-register-form');}});
+  root.addEventListener('keydown',event=>{if(event.key==='Enter'&&event.target.matches('#eb-login-form input,#eb-register-form input')){event.preventDefault();submitStudentAccess(event.target.closest('form').id==='eb-register-form');}});
+  window.addEventListener('openai:set_globals',event=>{if(event.detail?.globals?.widgetState){applySaved(event.detail.globals.widgetState);state.profile=null;render();}});
+  render();
+})();
+</script>
