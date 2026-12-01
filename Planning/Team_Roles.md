@@ -1,4 +1,5 @@
 
+
 # SmartEducation – Team Roles & Responsibilities
 
 ## 1. Team Member Roles
