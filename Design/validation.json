@@ -1,0 +1,48 @@
+{
+  "status": "passed",
+  "schema": "@sketch-hq/sketch-file-format 6.5.0",
+  "documentVersion": 146,
+  "pages": [
+    {
+      "name": "01 Wireframes",
+      "frames": [
+        "01 Student Login",
+        "02 Teacher Login",
+        "03 Student Registration",
+        "04 Student Dashboard",
+        "05 Browse Tutors",
+        "06 Book Session",
+        "07 My Sessions",
+        "08 Tutor Dashboard"
+      ]
+    },
+    {
+      "name": "02 Prototype",
+      "frames": [
+        "01 Student Login",
+        "02 Teacher Login",
+        "03 Student Registration",
+        "04 Student Dashboard",
+        "05 Browse Tutors",
+        "06 Book Session",
+        "07 My Sessions",
+        "08 Tutor Dashboard"
+      ]
+    }
+  ],
+  "editableLayers": 1552,
+  "editableTextLayers": 674,
+  "externalImages": 0,
+  "notes": [
+    "Schema validation completed for document, pages, metadata and user settings.",
+    "Figma import has not been tested in a signed-in Figma session.",
+    "SVG exports contain native text and paths, with no screenshots or foreignObject."
+  ],
+  "archiveIntegrity": "passed",
+  "visualComparison": {
+    "screens": 16,
+    "maxMeanAbsoluteChannelDifference": 1.282,
+    "scale": "0\u2013255",
+    "actualFigmaImport": "not tested"
+  }
+}
